@@ -1,0 +1,12 @@
+# Exclude Node.js dependencies
+/node_modules
+
+# Exclude IDE-specific files (e.g., VS Code)
+.vscode/
+
+# Exclude temporary or build files
+.DS_Store
+npm-debug.log*
+
+# Exclude sensitive environment variables (if any)
+.env
